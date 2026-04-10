@@ -18,7 +18,7 @@ setup(
     author_email='swenkooij@gmail.com',
     keywords=['sony', 'bravia', 'remote'],
     install_requires=[
-        'requests==2.12.4'
+        'requests==2.33.0'
     ],
     classifiers=[
         'Intended Audience :: Developers',
